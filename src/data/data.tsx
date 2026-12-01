@@ -120,6 +120,16 @@ export const projects: Project[] = [
 
 export const repos = [
   {
+    name: "testsprite-cli",
+    prs: [
+      {
+        title:
+          "fix(http): accept proxy variables written without a scheme",
+        url: "https://github.com/TestSprite/testsprite-cli/pull/732",
+      }
+    ],
+  },
+  {
     name: "concord-mcp",
     prs: [
       {
@@ -275,6 +285,11 @@ export const repos = [
   {
     name: "Zed",
     prs: [
+      {
+        title:
+          "gpui_linux: Fix X11 file drop position with display scaling",
+        url: "https://github.com/zed-industries/zed/pull/66866",
+      },
       {
         title:
           "git: Fix both-deleted conflicts being parsed as both-added",
