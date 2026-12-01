@@ -20,6 +20,10 @@ function projectWhy(name: string) {
       return "A YouTube clone built to learn how video platforms actually work under the hood.";
     case "RepoTune":
       return "Offline-first CLI. Built it to enforce pristine repos without needing API keys or complex setups.";
+    case "Oh My Gigabytes":
+      return "Built it to safely reclaim the gigabytes that caches, build output and old toolchains quietly eat.";
+    case "Human Brain":
+      return "Rotate, slice and explore real anatomy, follow signals along fibre tracts and fire a live neuron.";
     default:
       return "";
   }
@@ -66,7 +70,7 @@ export default function ProjectsPage() {
             <SectionMarker right="things i built">projects</SectionMarker>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-6">
               {projects.map((p) => {
-                const imageName = p.name === 'VeoMate' ? 'waitlist-veomate.png' : `${p.name.toLowerCase()}.png`;
+                const imageName = p.image ?? (p.name === 'VeoMate' ? 'waitlist-veomate.png' : `${p.name.toLowerCase()}.png`);
                 return (
                   <article key={p.name} className="flex flex-col border border-border rounded-sm overflow-hidden group hover:border-foreground/40 dark:hover:border-foreground/20 transition-colors duration-300 bg-card/20">
                     <div className="aspect-video w-full overflow-hidden border-b border-border bg-muted/30 relative">

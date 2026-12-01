@@ -66,9 +66,26 @@ type Project = {
   link: string;
   liveLink: string;
   video?: string;
+  image?: string;
 };
 
 export const projects: Project[] = [
+  {
+    name: "Oh My Gigabytes",
+    tech: "Rust • TypeScript • CLI",
+    desc: "See where your disk went. Finds developer clutter and deletes only what you confirm",
+    link: "https://github.com/akramcodez/oh-my-gigabytes",
+    liveLink: "https://www.oh-my-gigabytes.com",
+    image: "oh-my-gigabytes.png",
+  },
+  {
+    name: "Human Brain",
+    tech: "TypeScript • Preact • three.js",
+    desc: "Interactive 3D atlas of the human brain that runs in the browser",
+    link: "https://github.com/akramcodez/human-brain",
+    liveLink: "https://human-brain.akramcodez.com",
+    image: "human-brain.png",
+  },
   {
     name: "OsFit",
     tech: "Next.js • Tailwind • Supabase",
