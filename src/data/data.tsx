@@ -120,6 +120,25 @@ export const projects: Project[] = [
 
 export const repos = [
   {
+    name: "openlit",
+    prs: [
+      {
+        title: "fix(sdk/python): capture async OpenAI streaming responses",
+        url: "https://github.com/openlit/openlit/pull/1717",
+      },
+    ],
+  },
+  {
+    name: "monid",
+    prs: [
+      {
+        title:
+          "fix(compiler): close closed-term lint bypasses via .constructor, import() and scope decoys",
+        url: "https://github.com/monid-ai/monid/pull/183",
+      },
+    ],
+  },
+  {
     name: "testsprite-cli",
     prs: [
       {
@@ -294,6 +313,11 @@ export const repos = [
         title:
           "git: Fix both-deleted conflicts being parsed as both-added",
         url: "https://github.com/zed-industries/zed/pull/66648",
+      },
+      {
+        title:
+          "gpui: Sync system window tab groups when a window becomes active",
+        url: "https://github.com/zed-industries/zed/pull/66556",
       },
       {
         title:
@@ -630,6 +654,17 @@ export const aboutContent = [
 ];
 
 export const experiences = [
+  {
+    company: "Keiki",
+    logo: "/keiki.png",
+    link: "https://onkeiki.com/",
+    roles: [
+      {
+        title: "Ambassador",
+        period: "Dec 2026 - Present",
+      },
+    ],
+  },
   {
     company: "Nano Collective",
     logo: "/nc.png",

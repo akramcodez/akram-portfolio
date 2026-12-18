@@ -9,6 +9,10 @@ import { repos, socials, experiences } from "@/data/data";
 
 const totalPRs = repos.reduce((acc, r) => acc + r.prs.length, 0);
 
+function roleLabel(role: (typeof experiences)[number]["roles"][number]) {
+  return [role.title, role.type, role.location].filter(Boolean).join(" · ");
+}
+
 function social(name: string) {
   return socials.find((s) => s.name.toLowerCase() === name.toLowerCase());
 }
@@ -24,9 +28,7 @@ export default function WorkPage() {
         <div className="min-w-0 space-y-12 w-full">
           {/* experience */}
           <section id="experience" className="scroll-mt-20">
-            <SectionMarker
-              right="3 companies"
-            >
+            <SectionMarker right={`${experiences.length} companies`}>
               experience
             </SectionMarker>
 
@@ -50,7 +52,7 @@ export default function WorkPage() {
                     
                     {exp.roles.length === 1 ? (
                       <p className="text-[14px] md:text-[15px] text-foreground/85 mt-1">
-                        {exp.roles[0].title} · {exp.roles[0].type} · {exp.roles[0].location}
+                        {roleLabel(exp.roles[0])}
                       </p>
                     ) : (
                       <div className="mt-4 pl-2">
@@ -59,7 +61,7 @@ export default function WorkPage() {
                             <div key={rIndex}>
                               <div className="flex flex-wrap items-baseline justify-between gap-2">
                                 <p className="font-medium text-[14px] md:text-[15px] text-foreground/90">
-                                  {role.title} · {role.type} · {role.location}
+                                  {roleLabel(role)}
                                 </p>
                                 <p className="text-[13px] md:text-[14px] text-muted-foreground">
                                   {role.period}
