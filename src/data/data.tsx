@@ -653,7 +653,21 @@ export const aboutContent = [
   </>
 ];
 
-export const experiences = [
+export type ExperienceRole = {
+  title: string;
+  period: string;
+  type?: string;
+  location?: string;
+};
+
+type Experience = {
+  company: string;
+  logo: string;
+  link: string;
+  roles: ExperienceRole[];
+};
+
+export const experiences: Experience[] = [
   {
     company: "Keiki",
     logo: "/keiki.png",

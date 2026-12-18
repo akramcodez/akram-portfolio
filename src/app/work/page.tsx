@@ -5,11 +5,11 @@ import SectionMarker from "@/components/SectionMarker";
 import Image from "next/image";
 import { IoIosGitMerge } from "react-icons/io";
 
-import { repos, socials, experiences } from "@/data/data";
+import { repos, socials, experiences, type ExperienceRole } from "@/data/data";
 
 const totalPRs = repos.reduce((acc, r) => acc + r.prs.length, 0);
 
-function roleLabel(role: (typeof experiences)[number]["roles"][number]) {
+function roleLabel(role: ExperienceRole) {
   return [role.title, role.type, role.location].filter(Boolean).join(" · ");
 }
 
