@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   title: "SK Akram · full-stack developer & open-source contributor",
   description:
-    "SK Akram (@akramcodez), full-stack developer, CS student, open-source contributor. 50+ merged PRs across Zed, Zulip, CircuitVerse, Ghostfolio, Activepieces and more. Currently building at Nano Collective.",
+    "SK Akram (@akramcodez), full-stack developer, CS student, open-source contributor. 100+ merged PRs across Zed, Zulip, CircuitVerse, Ghostfolio, Activepieces and more. Currently building at Nano Collective.",
   keywords: [
     "Sk Akram",
     "akramcodez",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "SK Akram · full-stack developer & open-source contributor",
     description:
-      "Full-stack developer who learns by shipping. 50+ merged open-source PRs. Currently working with Nano Collective / Nanocoder.",
+      "Full-stack developer who learns by shipping. 100+ merged open-source PRs. Currently working with Nano Collective / Nanocoder.",
     url: "https://www.akramcodez.com",
     siteName: "SK Akram",
     images: [
@@ -82,7 +82,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SK Akram · full-stack developer & open-source contributor",
     description:
-      "Full-stack developer who learns by shipping. 50+ merged open-source PRs. Currently working with Nano Collective / Nanocoder.",
+      "Full-stack developer who learns by shipping. 100+ merged open-source PRs. Currently working with Nano Collective / Nanocoder.",
     images: ["https://www.akramcodez.com/og-image.jpg?v=2"],
     creator: "@akramcodez",
   },
